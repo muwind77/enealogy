@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="sealBg" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#C43B2E"/>
+      <stop offset="100%" stop-color="#8B2218"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#sealBg)"/>
+  <rect x="6" y="6" width="116" height="116" rx="23" fill="none" stroke="#EBC66C" stroke-width="2.5" stroke-opacity="0.85"/>
+  <g transform="translate(64,64)">
+    <g fill="#F4D37B" stroke="#7E2017" stroke-width="1.6">
+      <ellipse rx="8" ry="25" transform="rotate(0) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(22.5) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(45) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(67.5) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(90) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(112.5) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(135) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(157.5) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(180) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(202.5) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(225) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(247.5) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(270) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(292.5) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(315) translate(0,-27)"/>
+      <ellipse rx="8" ry="25" transform="rotate(337.5) translate(0,-27)"/>
+    </g>
+    <circle r="13.5" fill="#D9A83B" stroke="#7E2017" stroke-width="1.8"/>
+    <circle r="6.5" fill="#FCE59B"/>
+  </g>
+</svg>

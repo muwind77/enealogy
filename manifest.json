@@ -1,0 +1,20 @@
+{
+  "name": "大和皇室御系图",
+  "short_name": "大和皇室",
+  "description": "日本历代天皇与大和皇室交互式世系图",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F7F1E5",
+  "theme_color": "#A83024",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
